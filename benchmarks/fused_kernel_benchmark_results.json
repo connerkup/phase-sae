@@ -1,30 +1,30 @@
 {
   "1": {
     "batch_size": 1,
-    "topk_ms": 7.668891781941056,
-    "unfused_phasesae_ms": 9.369244361296296,
-    "fused_tdm_phasesae_ms": 10.392477842979133,
-    "speedup_vs_unfused": 0.9015409513358641
+    "topk_ms": 10.089212260209024,
+    "unfused_phasesae_ms": 12.08844639826566,
+    "fused_tdm_phasesae_ms": 4.206225839443505,
+    "speedup_vs_unfused": 2.873941357334487
   },
   "4": {
     "batch_size": 4,
-    "topk_ms": 17.95313362032175,
-    "unfused_phasesae_ms": 22.846790556795895,
-    "fused_tdm_phasesae_ms": 20.0722909392789,
-    "speedup_vs_unfused": 1.1382253588247695
+    "topk_ms": 17.07199214026332,
+    "unfused_phasesae_ms": 24.026871216483414,
+    "fused_tdm_phasesae_ms": 8.13133334275335,
+    "speedup_vs_unfused": 2.954850109286957
   },
   "16": {
     "batch_size": 16,
-    "topk_ms": 40.28096745721996,
-    "unfused_phasesae_ms": 78.60583278350532,
-    "fused_tdm_phasesae_ms": 41.72612728085369,
-    "speedup_vs_unfused": 1.8838516274088568
+    "topk_ms": 33.209570799954236,
+    "unfused_phasesae_ms": 78.11488405801356,
+    "fused_tdm_phasesae_ms": 29.559808881022036,
+    "speedup_vs_unfused": 2.642604503040776
   },
   "64": {
     "batch_size": 64,
-    "topk_ms": 103.08809514157474,
-    "unfused_phasesae_ms": 154.99589625746012,
-    "fused_tdm_phasesae_ms": 109.88967741839588,
-    "speedup_vs_unfused": 1.410468206830074
+    "topk_ms": 102.59088162332773,
+    "unfused_phasesae_ms": 156.3913017185405,
+    "fused_tdm_phasesae_ms": 71.49499613791704,
+    "speedup_vs_unfused": 2.1874440193947935
   }
 }

@@ -245,8 +245,9 @@ def fused_tdm_phase_sae(
         acts_p = acts_p * mask
         out_acts[:, start_m:end_m] = acts_p
 
-        # Immediate residual update
-        recon_p = acts_p @ w_dec_p
+        # Immediate residual update via Sparse Indexed Gather (O(k * d_in) instead of O(m * d_in))
+        topk_rows = w_dec_p[topk_idx]  # (N, k_per_phase, d_in)
+        recon_p = (topk_vals.unsqueeze(-1) * topk_rows).sum(dim=-2) * mask
         accum_recon += recon_p
         cur_residual -= recon_p
         phases_run += active_mask.int()
