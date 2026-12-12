@@ -1,8 +1,8 @@
 # PhaseSAE: Time-Division Multiplexed Dictionary Learning
 
-[![PyPI version](https://img.shields.io/badge/pypi-v0.1.0-blue.svg)](https://pypi.org/project/phase-sae/)
+[![CI](https://github.com/connerkup/phase-sae/actions/workflows/ci.yml/badge.svg)](https://github.com/connerkup/phase-sae/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
-[![arXiv](https://img.shields.io/badge/arXiv-2609.xxxxx-b31b1b.svg)](https://github.com/connerkup/phase-sae)
+[![Python 3.10+](https://img.shields.io/badge/python-3.10%2B-blue.svg)](https://www.python.org/downloads/)
 
 **PhaseSAE** is a sparse autoencoder architecture that introduces **Time-Division Multiplexing (TDM)** to dictionary learning for Large Language Model interpretability.
 
@@ -26,7 +26,9 @@ $$r^{(p+1)} = r^{(p)} - f^{(p)} W_{dec}^{(p)}$$
 ## Quickstart
 
 ```bash
-pip install phase-sae
+pip install git+https://github.com/connerkup/phase-sae.git
+# or from a local clone:
+pip install -e ".[dev]"
 ```
 
 ```python
